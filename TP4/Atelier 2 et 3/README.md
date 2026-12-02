@@ -131,7 +131,7 @@ Les ateliers portent sur la gestion des paquets avec le gestionnaire **DNF**, pu
 ```
 .
 ├── README.md
-├── TP4_administration_unix_Alaa_Berguigua.docx   # compte rendu (ateliers 2 et 3)
+├── Atelier 2 et 3.docx   # compte rendu (ateliers 2 et 3)
 └── captures/                                           # captures d'écran des ateliers 2 et 3
     ├── atelier2-01.jpeg … atelier2-08.jpeg
     └── atelier3-01.jpeg … atelier3-09.jpeg
