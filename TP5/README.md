@@ -141,8 +141,8 @@ Le TP porte sur la configuration réseau en ligne de commande : les commandes `i
 ```
 .
 ├── README.md
-├── TP5_administration_unix_Alaa_Berguigua.docx   # compte rendu complet
-└── captures/                                     # captures d'écran des 3 ateliers
+├── TP5.docx  
+└── captures/                                  
     ├── atelier1-01.png … atelier1-06.png
     ├── atelier2-01.png … atelier2-12.png
     └── atelier3-01.png … atelier3-07.png
